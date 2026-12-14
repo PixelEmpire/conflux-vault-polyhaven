@@ -1,0 +1,17 @@
+{
+  "id": "vault_polyhaven",
+  "name": "Vault: Poly Haven",
+  "version": "1.0.0",
+  "summary": "Browse and download Poly Haven's free CC0 HDRIs, textures and models from the Vault.",
+  "description": "Adds Poly Haven to the Project Browser's Vault: more than 2,000 free CC0 HDRIs, textures and models, browsed by type and category with thumbnails and search.\n\n- Pick a resolution and format, then Download. Each one is downloaded once into the studio's Vault download folder, checked against Poly Haven's checksums and made read-only, so everyone shares the same copy.\n- HDRIs as EXR or HDR, 1k to 24k.\n- Textures as MaterialX, glTF or Blender packages, or every map in EXR, PNG or JPG.\n- Models as USD, FBX, glTF or Blender, with their textures.\n- Studios can cap the largest resolution (Preferences > Vault).\n- The catalogue is cached in the shared folder, so it still browses when the internet is down.\n\nPoly Haven is free and funded by its supporters: https://www.patreon.com/polyhaven",
+  "author": "PixelEmpire",
+  "group": "Vault",
+  "icon": "icon.svg",
+  "dccs": ["*"],
+  "entry": "plugin.py:register",
+  "enabled_by_default": true,
+  "min_conflux": "1.0",
+  "license": "MIT",
+  "tier": "free",
+  "repository": "https://github.com/PixelEmpire/conflux-vault-polyhaven"
+}

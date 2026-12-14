@@ -1,0 +1,133 @@
+{
+ "hdris": {
+  "aarfontein_dawn": {
+   "type": 0,
+   "name": "Aarfontein Dawn",
+   "category": "Desert & Arid/Karoo & Scrubland/Rocky Outcrops",
+   "attributes": {
+    "time_of_day": "sunrise",
+    "weather": "clear",
+    "light_type": "natural",
+    "contrast": "medium",
+    "environment": "outdoor",
+    "sky_view": "open"
+   },
+   "tags": [
+    "hilltop",
+    "moon",
+    "dawn"
+   ],
+   "description": "Free 24K unclipped HDRI of a rocky grassland at dawn.",
+   "authors": {
+    "Jarod Guest": "processing",
+    "Greg Zaal": "photography"
+   },
+   "max_resolution": [
+    24576,
+    12288
+   ],
+   "img_version": "01ff5c8d",
+   "files_hash": "ad9005b096cf67d5526568356f4919a73c6e3cf6",
+   "categories": [
+    "outdoor",
+    "nature",
+    "natural light",
+    "medium contrast",
+    "clear",
+    "sunrise-sunset",
+    "skies"
+   ],
+   "date_published": 1794960000,
+   "download_count": 1908,
+   "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/aarfontein_dawn.png?width=256&height=256&format=webp&v=01ff5c8d"
+  }
+ },
+ "textures": {
+  "aerial_asphalt_01": {
+   "type": 1,
+   "name": "Aerial Asphalt 01",
+   "tags": [
+    "road",
+    "flat",
+    "cracked"
+   ],
+   "date_published": 1597061145,
+   "categories": [
+    "asphalt",
+    "outdoor",
+    "floor",
+    "road",
+    "man made",
+    "aerial"
+   ],
+   "dimensions": [
+    30000,
+    30000
+   ],
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "max_resolution": [
+    8192,
+    8192
+   ],
+   "files_hash": "cdf3",
+   "description": "Cracked asphalt.",
+   "category": "Asphalt & Bitumen/Asphalt/Worn Road Surface",
+   "attributes": {
+    "surface_use": "floor",
+    "condition": [
+     "weathered",
+     "cracked",
+     "worn"
+    ],
+    "origin": "man_made",
+    "setting": "outdoor",
+    "aerial": true
+   },
+   "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/aerial_asphalt_01.png?width=256&height=256&format=webp&v=151f24f1"
+  }
+ },
+ "models": {
+  "ArmChair_01": {
+   "type": 2,
+   "name": "Arm Chair 01",
+   "date_published": 1585605600,
+   "categories": [
+    "furniture",
+    "seating"
+   ],
+   "tags": [
+    "gothic",
+    "vintage",
+    "chair"
+   ],
+   "authors": {
+    "Kirill Sannikov": "All"
+   },
+   "max_resolution": [
+    4096,
+    4096
+   ],
+   "polycount": 5626,
+   "dimensions": [
+    848.43,
+    765.76,
+    1065.09
+   ],
+   "files_hash": "8a04",
+   "description": "An old armchair.",
+   "category": "Furniture/Seating/Chairs",
+   "attributes": {
+    "condition": [
+     "worn"
+    ],
+    "material": [
+     "wood",
+     "fabric"
+    ]
+   },
+   "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/ArmChair_01.png?width=256&height=256&format=webp&v=abbc4732"
+  }
+ }
+}
